@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Mini CRUD AJAX (fetch + JSON)</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <h1>Mini CRUD con fetch() (sin Base de Datos)</h1>
+  <p class="texto-explicativo">
+    Esta pantalla usa JavaScript para hablar con la API PHP y actualizar la tabla sin recargar la página.
+  </p>
+
+  <div id="msg" aria-live="polite"></div>
+
+  <form id="formCreate" autocomplete="off">
+    <label>Nombre
+      <input type="text" name="nombre" required>
+    </label>
+    <label>Email
+      <input type="email" name="email" required>
+    </label>
+    <button type="submit">Agregar usuario</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Nombre</th>
+        <th>Email</th>
+        <th>Acción</th>
+      </tr>
+    </thead>
+    <tbody id="tbody"></tbody>
+  </table>
+  <p><a href="/index.php">Ir a Parte 1 (AJAX con fetch)</a></p>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
